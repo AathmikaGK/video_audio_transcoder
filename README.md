@@ -2,7 +2,17 @@
 
 A cloud service that converts uploaded video into audio and text transcripts.
 
-![Sign-in screen](docs/screenshots/transcoder-login.png)
+## Screenshots
+
+The signed-in screen is shown with sample files; it was captured without the AWS back end.
+
+**Home: uploads, files and jobs**
+
+![Home: uploads, files and jobs](docs/screenshots/home.png)
+
+**Sign in**
+
+![Sign in](docs/screenshots/transcoder-login.png)
 
 ## Features
 
